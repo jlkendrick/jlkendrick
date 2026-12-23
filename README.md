@@ -2,7 +2,7 @@
 
 Visit my website at https://jlkendrick.dev
 
-- 🔭 I’m currently working on Grimoire and Sprite
+- 🔭 I’m currently working on Court Vision
 - 🌱 I’m currently learning a lot
 - 👯 I’m looking to collaborate on any of my projects
 - 💬 Ask me about fantasy basketball
